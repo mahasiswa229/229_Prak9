@@ -1,4 +1,4 @@
-package com.example.myroomsatu.uicontroller
+package com.example.myroomsatu.view.uicontroller
 
 
 @Composable

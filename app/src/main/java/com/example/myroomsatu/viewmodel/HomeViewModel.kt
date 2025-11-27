@@ -1,4 +1,4 @@
-package viewmodel
+package com.example.myroomsatu.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

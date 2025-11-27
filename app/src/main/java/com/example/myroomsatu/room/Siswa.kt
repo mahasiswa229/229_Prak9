@@ -1,5 +1,7 @@
 package com.example.myroomsatu.room
 
+import androidx.room.PrimaryKey
+
 @Entity(tableName = "tblSiswa")
 data class Siswa(
     @PrimaryKey(autoGenerate = true)

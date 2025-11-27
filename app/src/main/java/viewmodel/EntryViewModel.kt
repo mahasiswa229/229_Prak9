@@ -14,4 +14,10 @@ class EntryViewModel (private val repositoriSiswa: RepositoriSiswa): ViewModel()
         uiStateSiswa =
             UIStateSiswa(detailSiswa = detailSiswa, isEntryValid = validasiInput(detailSiswa))
     }
+    //    fungsi utnuk menyimpan data yang di entry
+    suspend fun saveSiswa(){
+        if (validasiInput()){
+            repositoriSiswa.insertSiswa(uiStateSiswa.detailSiswa.toSiswa())
+        }
+    }
 }

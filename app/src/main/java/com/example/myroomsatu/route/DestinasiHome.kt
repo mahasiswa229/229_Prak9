@@ -1,4 +1,8 @@
 package com.example.myroomsatu.route
 
-object DestinasiHome {
+import com.example.myroomsatu.R
+
+object DestinasiHome : DestinasiNavigasi {
+    override val route = "home"
+    override val titleRes = "Data Siswa"
 }

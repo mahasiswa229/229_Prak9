@@ -1,5 +1,12 @@
 package viewmodel
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.lifecycle.ViewModel
+import com.example.myroomsatu.repositori.RepositoriSiswa
+import com.example.myroomsatu.room.Siswa
+
 class EntryViewModel (private val repositoriSiswa: RepositoriSiswa): ViewModel(){
     //    berisikan status siswa saat ini
     var uiStateSiswa by mutableStateOf(UIStateSiswa())

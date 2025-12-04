@@ -27,8 +27,10 @@ fun HostNavigasi(
 
         composable(route = DestinasiHome.route) {
             HomeScreen(
-                navigateToItemEntry = { navController.navigate(route = DestinasiEntry.route) },
-            )
+                navigateToItemEntry = {navController.navigate(route = DestinasiEntry.route)},
+                navigateToItemDetail = {
+                    navController.navigate("${DestinasiDetailSiswa.route}/${it}")
+                }
         }
 
         composable(route = DestinasiEntry.route) {
